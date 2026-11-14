@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0747-largest-number-at-least-twice-of-others](https://github.com/manmeet8549/leetcode-problems/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0766-toeplitz-matrix](https://github.com/manmeet8549/leetcode-problems/tree/master/0766-toeplitz-matrix) |
 | [0821-shortest-distance-to-a-character](https://github.com/manmeet8549/leetcode-problems/tree/master/0821-shortest-distance-to-a-character) |
+| [0867-transpose-matrix](https://github.com/manmeet8549/leetcode-problems/tree/master/0867-transpose-matrix) |
 | [2747-count-zero-request-servers](https://github.com/manmeet8549/leetcode-problems/tree/master/2747-count-zero-request-servers) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/manmeet8549/leetcode-problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Two Pointers
@@ -232,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0661-image-smoother](https://github.com/manmeet8549/leetcode-problems/tree/master/0661-image-smoother) |
 | [0733-flood-fill](https://github.com/manmeet8549/leetcode-problems/tree/master/0733-flood-fill) |
 | [0766-toeplitz-matrix](https://github.com/manmeet8549/leetcode-problems/tree/master/0766-toeplitz-matrix) |
+| [0867-transpose-matrix](https://github.com/manmeet8549/leetcode-problems/tree/master/0867-transpose-matrix) |
 ## Greedy
 |  |
 | ------- |
@@ -249,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/manmeet8549/leetcode-problems/tree/master/0495-teemo-attacking) |
 | [0566-reshape-the-matrix](https://github.com/manmeet8549/leetcode-problems/tree/master/0566-reshape-the-matrix) |
 | [0682-baseball-game](https://github.com/manmeet8549/leetcode-problems/tree/master/0682-baseball-game) |
+| [0867-transpose-matrix](https://github.com/manmeet8549/leetcode-problems/tree/master/0867-transpose-matrix) |
 ## Stack
 |  |
 | ------- |
