@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/manmeet8549/leetcode-problems/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/manmeet8549/leetcode-problems/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/manmeet8549/leetcode-problems/tree/master/0171-excel-sheet-column-number) |
+| [0205-isomorphic-strings](https://github.com/manmeet8549/leetcode-problems/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/manmeet8549/leetcode-problems/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/manmeet8549/leetcode-problems/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/manmeet8549/leetcode-problems/tree/master/0389-find-the-difference) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/manmeet8549/leetcode-problems/tree/master/0013-roman-to-integer) |
 | [0128-longest-consecutive-sequence](https://github.com/manmeet8549/leetcode-problems/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/manmeet8549/leetcode-problems/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/manmeet8549/leetcode-problems/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/manmeet8549/leetcode-problems/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/manmeet8549/leetcode-problems/tree/master/0219-contains-duplicate-ii) |
 | [0229-majority-element-ii](https://github.com/manmeet8549/leetcode-problems/tree/master/0229-majority-element-ii) |
