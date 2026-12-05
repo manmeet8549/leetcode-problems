@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/manmeet8549/leetcode-problems/tree/master/0746-min-cost-climbing-stairs) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/manmeet8549/leetcode-problems/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0766-toeplitz-matrix](https://github.com/manmeet8549/leetcode-problems/tree/master/0766-toeplitz-matrix) |
+| [0804-unique-morse-code-words](https://github.com/manmeet8549/leetcode-problems/tree/master/0804-unique-morse-code-words) |
 | [0821-shortest-distance-to-a-character](https://github.com/manmeet8549/leetcode-problems/tree/master/0821-shortest-distance-to-a-character) |
 | [0867-transpose-matrix](https://github.com/manmeet8549/leetcode-problems/tree/master/0867-transpose-matrix) |
 | [2747-count-zero-request-servers](https://github.com/manmeet8549/leetcode-problems/tree/master/2747-count-zero-request-servers) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/manmeet8549/leetcode-problems/tree/master/0500-keyboard-row) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/manmeet8549/leetcode-problems/tree/master/0599-minimum-index-sum-of-two-lists) |
 | [0709-to-lower-case](https://github.com/manmeet8549/leetcode-problems/tree/master/0709-to-lower-case) |
+| [0804-unique-morse-code-words](https://github.com/manmeet8549/leetcode-problems/tree/master/0804-unique-morse-code-words) |
 | [0821-shortest-distance-to-a-character](https://github.com/manmeet8549/leetcode-problems/tree/master/0821-shortest-distance-to-a-character) |
 ## Trie
 |  |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0697-degree-of-an-array](https://github.com/manmeet8549/leetcode-problems/tree/master/0697-degree-of-an-array) |
 | [0705-design-hashset](https://github.com/manmeet8549/leetcode-problems/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/manmeet8549/leetcode-problems/tree/master/0706-design-hashmap) |
+| [0804-unique-morse-code-words](https://github.com/manmeet8549/leetcode-problems/tree/master/0804-unique-morse-code-words) |
 | [2747-count-zero-request-servers](https://github.com/manmeet8549/leetcode-problems/tree/master/2747-count-zero-request-servers) |
 ## Math
 |  |
