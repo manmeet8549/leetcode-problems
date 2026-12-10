@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/manmeet8549/leetcode-problems/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/manmeet8549/leetcode-problems/tree/master/0867-transpose-matrix) |
 | [0896-monotonic-array](https://github.com/manmeet8549/leetcode-problems/tree/master/0896-monotonic-array) |
+| [0908-smallest-range-i](https://github.com/manmeet8549/leetcode-problems/tree/master/0908-smallest-range-i) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/manmeet8549/leetcode-problems/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [2747-count-zero-request-servers](https://github.com/manmeet8549/leetcode-problems/tree/master/2747-count-zero-request-servers) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/manmeet8549/leetcode-problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -168,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/manmeet8549/leetcode-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0598-range-addition-ii](https://github.com/manmeet8549/leetcode-problems/tree/master/0598-range-addition-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/manmeet8549/leetcode-problems/tree/master/0628-maximum-product-of-three-numbers) |
+| [0908-smallest-range-i](https://github.com/manmeet8549/leetcode-problems/tree/master/0908-smallest-range-i) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/manmeet8549/leetcode-problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Sorting
 |  |
