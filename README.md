@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0867-transpose-matrix](https://github.com/manmeet8549/leetcode-problems/tree/master/0867-transpose-matrix) |
 | [0896-monotonic-array](https://github.com/manmeet8549/leetcode-problems/tree/master/0896-monotonic-array) |
 | [0908-smallest-range-i](https://github.com/manmeet8549/leetcode-problems/tree/master/0908-smallest-range-i) |
+| [0944-delete-columns-to-make-sorted](https://github.com/manmeet8549/leetcode-problems/tree/master/0944-delete-columns-to-make-sorted) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/manmeet8549/leetcode-problems/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [2747-count-zero-request-servers](https://github.com/manmeet8549/leetcode-problems/tree/master/2747-count-zero-request-servers) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/manmeet8549/leetcode-problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0709-to-lower-case](https://github.com/manmeet8549/leetcode-problems/tree/master/0709-to-lower-case) |
 | [0804-unique-morse-code-words](https://github.com/manmeet8549/leetcode-problems/tree/master/0804-unique-morse-code-words) |
 | [0821-shortest-distance-to-a-character](https://github.com/manmeet8549/leetcode-problems/tree/master/0821-shortest-distance-to-a-character) |
+| [0944-delete-columns-to-make-sorted](https://github.com/manmeet8549/leetcode-problems/tree/master/0944-delete-columns-to-make-sorted) |
 ## Trie
 |  |
 | ------- |
@@ -319,4 +321,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/manmeet8549/leetcode-problems/tree/master/0961-n-repeated-element-in-size-2n-array) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0944-delete-columns-to-make-sorted](https://github.com/manmeet8549/leetcode-problems/tree/master/0944-delete-columns-to-make-sorted) |
 <!---LeetCode Topics End-->
