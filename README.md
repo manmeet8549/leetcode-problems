@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0908-smallest-range-i](https://github.com/manmeet8549/leetcode-problems/tree/master/0908-smallest-range-i) |
 | [0944-delete-columns-to-make-sorted](https://github.com/manmeet8549/leetcode-problems/tree/master/0944-delete-columns-to-make-sorted) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/manmeet8549/leetcode-problems/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/manmeet8549/leetcode-problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/manmeet8549/leetcode-problems/tree/master/1051-height-checker) |
 | [2747-count-zero-request-servers](https://github.com/manmeet8549/leetcode-problems/tree/master/2747-count-zero-request-servers) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/manmeet8549/leetcode-problems/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/manmeet8549/leetcode-problems/tree/master/0455-assign-cookies) |
 | [0821-shortest-distance-to-a-character](https://github.com/manmeet8549/leetcode-problems/tree/master/0821-shortest-distance-to-a-character) |
 | [0832-flipping-an-image](https://github.com/manmeet8549/leetcode-problems/tree/master/0832-flipping-an-image) |
+| [0977-squares-of-a-sorted-array](https://github.com/manmeet8549/leetcode-problems/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -196,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/manmeet8549/leetcode-problems/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/manmeet8549/leetcode-problems/tree/master/0645-set-mismatch) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/manmeet8549/leetcode-problems/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0977-squares-of-a-sorted-array](https://github.com/manmeet8549/leetcode-problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/manmeet8549/leetcode-problems/tree/master/1051-height-checker) |
 | [2747-count-zero-request-servers](https://github.com/manmeet8549/leetcode-problems/tree/master/2747-count-zero-request-servers) |
 ## Dynamic Programming
